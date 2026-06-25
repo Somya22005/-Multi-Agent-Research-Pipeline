@@ -1,35 +1,16 @@
-# Web App
-streamlit>=1.47.0
-
-# LLM
-mistralai>=2.5.0
-langchain-groq>=0.3.7
-
-# Search
-tavily-python>=0.7.26
-
-# LangChain Ecosystem
-langchain>=0.3.27
-langchain-core>=0.3.72
-langchain-community>=0.3.27
-langgraph>=0.6.5
-
-# Environment Variables
-python-dotenv>=1.1.0
-
-# HTTP
-requests>=2.32.4
-httpx>=0.28.1
-
-# HTML Parsing
-beautifulsoup4>=4.13.4
-
-# Tokenizer
-tiktoken>=0.11.0
-
-# Data Validation
-pydantic>=2.11.7
-
-# Utilities
-typing-extensions>=4.15.0
-rich>=14.1.0
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-mistralai
+langgraph
+mistralai
+tavily-python
+python-dotenv
+beautifulsoup4
+requests
+httpx
+tiktoken
+pydantic
+rich
