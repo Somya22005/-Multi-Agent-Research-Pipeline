@@ -14,9 +14,9 @@ from langchain_core.output_parsers import StrOutputParser
 from tools import web_search,fetch_page
 x = os.getenv("MODEL_CHOICE", "b")
 if x.lower() == 'a':
-    model = ChatGroq(model="llama-3.3-70b-versatile", api_key=groq_key)
-else:
     model = ChatMistralAI(model_name="mistral-small-2506", api_key=mistral)
+else:
+    model =ChatGroq(model="llama-3.3-70b-versatile", api_key=groq_key)
 #1st agent
 def search_tool():
     return create_agent(
